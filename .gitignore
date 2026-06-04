@@ -14,3 +14,7 @@ coverage
 docs/pages/api/generated/
 docs/_site/
 docs/.jekyll-cache/
+
+# Build artifacts
+.pnpm-store
+dist
